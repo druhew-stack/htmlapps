@@ -50,8 +50,8 @@ generate_index() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="HTMLApps">
-<title>HTMLApps</title>
+<meta name="apple-mobile-web-app-title" content="Hew HQ">
+<title>Hew HQ</title>
 <link rel="icon" type="image/svg+xml" href="./logo.svg">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <style>
@@ -99,7 +99,7 @@ generate_index() {
   <header>
     <img class="logo" src="./logo.svg" alt="" width="60" height="60">
     <div>
-      <h1>HTMLApps</h1>
+      <h1>Hew HQ</h1>
       <p class="subtitle">Your launcher</p>
     </div>
   </header>
