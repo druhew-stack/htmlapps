@@ -6,6 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="HTMLApps">
 <title>HTMLApps</title>
+<link rel="icon" type="image/svg+xml" href="./logo.svg">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <style>
   :root {
     --bg: #0f1115; --card: #1a1d24; --card-hover: #232730;
@@ -24,8 +26,9 @@
     -webkit-font-smoothing: antialiased;
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  header { margin-bottom: 28px; }
-  h1 { font-size: 28px; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.02em; }
+  header { margin-bottom: 28px; display: flex; align-items: center; gap: 16px; }
+  .logo { width: 60px; height: 60px; flex: none; display: block; }
+  h1 { font-size: 28px; font-weight: 600; margin: 0 0 3px; letter-spacing: -0.02em; }
   .subtitle { color: var(--muted); font-size: 15px; margin: 0; }
   .grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
   @media (min-width: 560px) { .grid { grid-template-columns: 1fr 1fr; } }
@@ -48,8 +51,11 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>HTMLApps</h1>
-    <p class="subtitle">Your launcher</p>
+    <img class="logo" src="./logo.svg" alt="" width="60" height="60">
+    <div>
+      <h1>HTMLApps</h1>
+      <p class="subtitle">Your launcher</p>
+    </div>
   </header>
   <div class="grid">
     <a class="card" href="./balance_achilles_maintenance_program.html">
