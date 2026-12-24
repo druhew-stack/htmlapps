@@ -179,6 +179,18 @@
     .section-toggle { display: none; }
     .section-body-inner { padding-left: 16px; padding-right: 16px; }
   }
+
+  /* Dark mode: follows the device setting */
+  @media screen and (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #161411; --bg-alt: #29251f; --ink: #ece6da; --ink-soft: #c2bbae; --ink-mute: #978f82;
+      --rule: #3a352c; --accent: #ec8560; --accent-soft: #ec8560; --accent-bg: #3a231a;
+      --accent2: #86bd98; --accent2-bg: #1d2f25; --paper: #1f1c18;
+      --rest: #d8b95c; --rest-bg: #332b15;
+    }
+    .day-pill.rest { color: #dcc173; }
+  }
 </style>
 </head>
 <body>
