@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#080d1a" />
+<meta name="theme-color" content="#080d1a" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)" />
 <title>Japan Winter Trip · December 2026 – January 2027</title>
 <meta name="claude:search" content="A family trip plan for Japan in winter: Tokyo, Yokohama and the Madarao ski area. Tabs hold day-by-day plans, guest visits, a birthday day, transport and a booking checklist. Dark blue travel itinerary with gold headings.">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -120,6 +121,38 @@
     .nav-btn { padding: 14px 12px; font-size: 13px; }
     .day-card { grid-template-columns: 60px 1fr; }
     .day-num { font-size: 22px; }
+  }
+
+  /* Light mode: follows the device setting. The dark colours above are the default. */
+  @media (prefers-color-scheme: light) {
+    :root { color-scheme: light; }
+    body { background: #f7f4ec; color: #1b2438; }
+    .hero-title, .section-title, .day-heading, .guest-info h3, .highlight-name, .timeline-title,
+    .info-value, .activity-name, .sub-heading, .booking-what { color: #1b2438; }
+    .hero-subtitle, .section-intro, .day-notes li, .timeline-body, .tip-text, .birthday-banner .text { color: #4a5263; }
+    .info-label, .guest-info p, .activity-note, .highlight-desc, .booking-who, .nav-btn, .guest-btn { color: #626878; }
+    .hero-eyebrow, .hero-title em, .section-title em, .pill, .nav-btn.active, .day-num, .day-mon, .day-notes li::before,
+    .slot-label, .highlight-num, .timeline-date, .tip-label, .birthday-banner .text strong, .urgency-ahead { color: #80591a; }
+    a[style*="c9a96e"] { color: #80591a !important; }
+    .nav-btn:hover { color: #1b2438; }
+    .nav-btn.active { color: #80591a; border-bottom-color: #80591a; }
+    .nav { background: rgba(247,244,236,0.95); border-bottom-color: #ddd6c6; }
+    .info-cell, .day-body, .activity-card, .tip-card, .booking-item, .highlight-card { background: #ffffff; }
+    .info-bar { background: #e4decf; border-color: #e4decf; }
+    .day-card, .activity-card, .tip-card, .booking-item, .highlight-card { border-color: #e4decf; }
+    .day-label { background: #f3ead6; border-right-color: #e6d9bb; }
+    .guest-header { border-bottom-color: #ddd6c6; }
+    .guest-btn { border-color: #cfc8b8; }
+    .pill { background: #f3ead6; border-color: #d9c69c; }
+    .timeline-dot { background: #a87a2c; border-color: #f7f4ec; }
+    .divider { background: linear-gradient(to right, transparent, #d5cdbb, transparent); }
+    .birthday-banner { background: #f5ecd9; border-color: #dcc99f; }
+    .badge-1, .guest-btn[data-guest="1"].active { background: #e4eefb; border-color: #8db5e8; color: #1d56ad; }
+    .badge-2, .guest-btn[data-guest="2"].active { background: #dff3ea; border-color: #82c9ab; color: #0a6848; }
+    .badge-3, .guest-btn[data-guest="3"].active { background: #fbe6ea; border-color: #eaa3b1; color: #b02644; }
+    .urgency-now { color: #b02644; }
+    .urgency-none { color: #0a6848; }
+    .urgency-share, .urgency-dec { color: #1d56ad; }
   }
 </style>
 </head>
