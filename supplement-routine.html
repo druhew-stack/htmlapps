@@ -322,6 +322,17 @@
     display: block;
     margin-bottom: 0.4rem;
   }
+
+  /* Dark mode: follows the device setting */
+  @media screen and (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #141612; --bg-card: #1e211b; --ink: #e9e7e0; --ink-soft: #bdbbb2; --ink-faint: #93928a;
+      --accent: #9cc495; --accent-soft: #8fb488; --warm: #e58a66; --rule: #35392f; --highlight: #37311a;
+    }
+    .scenario ol li::before { background: #3d6239; }
+    .principles { background: #26402a; }
+  }
 </style>
 </head>
 <body>
